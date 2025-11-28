@@ -1,0 +1,19 @@
+#listMovie{
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+} 
+
+.showMore{
+   border: none;
+   background-color: transparent;
+   text-decoration: underline;
+   color: green;
+}
+.showLess{
+   border: none;
+   background-color: transparent;
+   text-decoration: underline;
+   color: red;
+
+}
